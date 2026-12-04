@@ -2,8 +2,8 @@
   "schema": "kitforge.custody_inputs.v1",
   "slug": "victoriametrics",
   "repo": "https://github.com/VictoriaMetrics/VictoriaMetrics",
-  "ref": "v1.156.0",
-  "commit": "0c1bf87a0c9843c30566df0c0aa6593466425ac5",
+  "ref": "v1.157.0",
+  "commit": "1cc50e8a514bb5bd8d4486a7c26a1ca5d539cafc",
   "edition": "CE",
   "ce_audit": {
     "ce_only": true,
