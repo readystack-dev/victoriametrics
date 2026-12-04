@@ -25,7 +25,7 @@ Operations and SRE teams who store and query large volumes of monitoring metrics
 
 VictoriaMetrics is a time series database and monitoring solution, open source in both its single-node and cluster versions, with its own query language, MetricsQL.
 
-A typical use: A company's monitoring has outgrown the local storage of its servers. Agents send metrics to a VictoriaMetrics cluster, which keeps them for long-term storage; dashboards query them with MetricsQL, and alert rules run against the same data.
+A typical use: A company's monitoring has outgrown the local storage of its servers. Agents send metrics to a single-node VictoriaMetrics instance, which keeps them for long-term storage; dashboards query them with MetricsQL.
 
 From the upstream project's own description: https://github.com/VictoriaMetrics/VictoriaMetrics, https://docs.victoriametrics.com/.
 
