@@ -2,15 +2,17 @@
 
 **Stable, Open-source Releases, Automated** · [readystack.dev](https://readystack.dev)
 
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fvictoriametrics-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/victoriametrics) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/victoriametrics)](https://hub.docker.com/r/readystack/victoriametrics)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fvictoriametrics-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/victoriametrics) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/victoriametrics)](https://hub.docker.com/r/readystack/victoriametrics) [![Grade at release](https://img.shields.io/badge/grade%20at%20release-A%20%2894%25%29-2ea44f)](https://readystack.dev/products/victoriametrics) [![Signed: cosign](https://img.shields.io/badge/signed-cosign-2ea44f)](https://readystack.dev/keys/cosign.pub) ![SBOM: SPDX](https://img.shields.io/badge/SBOM-SPDX-2ea44f) ![Provenance: SLSA v1](https://img.shields.io/badge/provenance-SLSA%20v1-2ea44f) ![Offline rebuild: verified](https://img.shields.io/badge/offline%20rebuild-verified-2ea44f)
 
 # VictoriaMetrics: ReadyStack build kit
 
 The offline build kit for the Docker image `readystack/victoriametrics:v1.157.0-CE-ubuntu24.04-r2`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
 - Release: [v1.157.0-CE-ubuntu24.04-r2](https://github.com/readystack-dev/victoriametrics/releases/tag/v1.157.0-CE-ubuntu24.04-r2)
-- Image: [`docker.io/readystack/victoriametrics:v1.157.0-CE-ubuntu24.04-r2`](https://hub.docker.com/r/readystack/victoriametrics/tags), manifest digest `sha256:36a23d0e08e13a58f30429bfa55280f12fb8ca8db5f9b968ef4157f23f13356c`
+- Image: [`docker.io/readystack/victoriametrics:v1.157.0-CE-ubuntu24.04-r2`](https://hub.docker.com/r/readystack/victoriametrics/tags), manifest digest `sha256:203c9f1090e01fe02f1eacd42db81782727c259fb51775ae88d47b057ccc1b9e`
 - Product page: https://readystack.dev/products/victoriametrics
+- Source and build recipe: https://readystack.dev/products/victoriametrics/recipe
+- Build trail: https://readystack.dev/products/victoriametrics/trail/v1.157.0-CE-ubuntu24.04-r2
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=victoriametrics
 
 ## The image
@@ -26,6 +28,18 @@ VictoriaMetrics is a time series database and monitoring solution, open source i
 A typical use: A company's monitoring has outgrown the local storage of its servers. Agents send metrics to a single-node VictoriaMetrics instance, which keeps them for long-term storage; dashboards query them with MetricsQL.
 
 From the upstream project's own description: https://github.com/VictoriaMetrics/VictoriaMetrics, https://docs.victoriametrics.com/.
+
+## This release
+
+- Docker Scout policy grade at release: **A** (94%), graded 2026-12-09 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
+  - Docker Scout counts 10 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
+- Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
+- Runs as a non-root user (`victoriametrics`).
+- Attestations on the image: an SPDX SBOM and SLSA provenance v1.
+- Rebuilt from this kit with network egress blocked on 2026-12-09; the rebuilt image digest is the published one.
+- Base: Ubuntu 24.04.
+
+The current grade, measured again every day, is on https://readystack.dev/products/victoriametrics.
 
 VictoriaMetrics is distributed under its upstream licence (Apache-2.0); the kit contains upstream's source under that licence, and each vendored component under its own.
 
