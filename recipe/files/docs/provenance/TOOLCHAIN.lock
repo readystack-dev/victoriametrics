@@ -14,6 +14,11 @@
       "min_version": "10.42-4ubuntu2.2",
       "package": "libpcre2-8-0",
       "reason": "CVE-2026-103111, CVE-2026-86145, CVE-2026-89156, CVE-2026-89157 \u2026: libpcre2-8-0 10.42-4ubuntu2.1 -> 10.42-4ubuntu2.2"
+    },
+    {
+      "min_version": "2.39-0ubuntu8.13",
+      "package": "libc6",
+      "reason": "CVE-2026-136270: libc6 2.39-0ubuntu8.12 -> 2.39-0ubuntu8.13"
     }
   ],
   "binaries_from_component_images": [],
@@ -25,7 +30,7 @@
       ],
       "build_tags": [],
       "cgo_enabled": 0,
-      "ldflags": "-s -w -X github.com/VictoriaMetrics/VictoriaMetrics/lib/buildinfo.Version=victoria-metrics-20261203-204021-tags-@VERSION@-0-g@COMMIT:10@",
+      "ldflags": "-s -w -X github.com/VictoriaMetrics/VictoriaMetrics/lib/buildinfo.Version=victoria-metrics-20261209-062308-tags-@VERSION@-0-g@COMMIT:10@",
       "main_pkg": "./app/victoria-metrics",
       "name": "victoria-metrics",
       "out_path": "/usr/bin/victoria-metrics",
@@ -46,7 +51,7 @@
     }
   ],
   "build_method": "source-rebuild-go",
-  "chain_id": 1469,
+  "chain_id": 1549,
   "dep_bumps": [
     {
       "module": "github.com/go-jose/go-jose/v4",
@@ -67,13 +72,13 @@
   "expected_residuals": [],
   "images": [
     {
-      "digest": "sha256:4fa7c968ba93f1635670522dbb01a2c78150443e1385746924566079f36570ea",
-      "ref": "golang:1.27.4-bookworm",
+      "digest": "sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f",
+      "ref": "golang:1.27.5-bookworm",
       "role": "builder"
     },
     {
-      "digest": "sha256:4fa7c968ba93f1635670522dbb01a2c78150443e1385746924566079f36570ea",
-      "ref": "golang:1.27.4-bookworm",
+      "digest": "sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f",
+      "ref": "golang:1.27.5-bookworm",
       "role": "offline_builder"
     },
     {
@@ -98,16 +103,16 @@
       "GOFLAGS": "-mod=vendor",
       "GOTOOLCHAIN": "local"
     },
-    "builder_image": "golang:1.27.4-bookworm",
+    "builder_image": "golang:1.27.5-bookworm",
     "commit": "1cc50e8a514bb5bd8d4486a7c26a1ca5d539cafc",
     "commit_epoch": 1795184076,
     "go_module_root": "github.com/VictoriaMetrics/VictoriaMetrics",
     "go_version_required": "1.27.4",
     "ref": "v1.157.0",
     "repo": "https://github.com/VictoriaMetrics/VictoriaMetrics",
-    "source_date_epoch": 1796330421,
+    "source_date_epoch": 1796797388,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v1.157.0-CE-ubuntu24.04-r1 was cut (2026-12-03T20:40:21Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 1cc50e8a514b, dated 2026-11-20T14:14:36Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release v1.157.0-CE-ubuntu24.04-r2 was cut (2026-12-09T06:23:08Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 1cc50e8a514b, dated 2026-11-20T14:14:36Z (source.commit_epoch).",
     "vendor_committed": true
   },
   "version": "v1.157.0"

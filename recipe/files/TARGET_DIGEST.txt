@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:5c86171fff96471b83265a2b9f08906a145fe521eea5c993180111e8a2e52cf3
-config_digest=sha256:3c7ba47f62386e74c8cd0749832c47c4256f28e1c68041a447fc8a3aa5c9af5a
-tag=readystack/victoriametrics:v1.157.0-CE-ubuntu24.04-r1
+image_manifest_digest=sha256:203c9f1090e01fe02f1eacd42db81782727c259fb51775ae88d47b057ccc1b9e
+config_digest=sha256:62c98a8df0f84e0557392691bf2177d1bd1489be2132043b0ee545cc94c7d8ae
+tag=readystack/victoriametrics:v1.157.0-CE-ubuntu24.04-r2
 probe_port=8428
 probe_path=/health
 probe_timeout=180
