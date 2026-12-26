@@ -1,4 +1,4 @@
-# Provenance — VictoriaMetrics (`v1.157.0-CE-ubuntu24.04-r3`)
+# Provenance — VictoriaMetrics (`v1.157.0-CE-ubuntu24.04-r4`)
 
 Every item below is copied from a record in this archive; the record is named in brackets.
 
@@ -13,18 +13,18 @@ Every item below is copied from a record in this archive; the record is named in
 
 - Method: `source-rebuild-go`; base image `scratch + a chiselled Ubuntu 24.04 runtime (vendored/chisel/slices.txt, packages.tsv)`
 - Compiled with `--network=none` from vendored source, dependencies and base images; BuildKit pinned to `moby/buildkit:v0.31.2` (shipped in `toolchain/`).
-- SOURCE_DATE_EPOCH: `1797415679` [`SOURCE_DATE_EPOCH.txt`]
+- SOURCE_DATE_EPOCH: `1798104576` [`SOURCE_DATE_EPOCH.txt`]
 - Frozen inputs: [`docs/provenance/FREEZE_MANIFEST.json`], build recipe: [`docs/provenance/BUILD_RECIPE.json`].
 
 ## Output
 
-- Published image: `readystack/victoriametrics:v1.157.0-CE-ubuntu24.04-r3` — index digest `sha256:8922a351ef4e6d5334633885ef43cce15c9bd4239f659c01441c0005ee3c6e40` [`docs/provenance/LOCKED_DIGEST.txt`]
-- linux/amd64 image digest `sha256:8a8a96356dbb9c88be6a4b946f35ea55d47ae6e50df5bec9263d4cf473a9b0a8` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
+- Published image: `readystack/victoriametrics:v1.157.0-CE-ubuntu24.04-r4` — index digest `sha256:e316dfec401f000db201fc72259ee1c4e3f319a36bb4f3ea8a5ab957fe6266d6` [`docs/provenance/LOCKED_DIGEST.txt`]
+- linux/amd64 image digest `sha256:5cb576301de7c2731ca2797bc87afbeb538d9aa35d69e8807b8ac6518ef159dd` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
 
 ## Attestations and signature
 
 - SBOM + SLSA provenance attached to the image: attached: an SPDX SBOM and SLSA v1 provenance [`docs/provenance/SCOUT_VERDICT.json`]
-- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/victoriametrics:v1.157.0-CE-ubuntu24.04-r3`
+- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/victoriametrics:v1.157.0-CE-ubuntu24.04-r4`
 
 ## Pinned inputs, and why
 
@@ -32,5 +32,5 @@ Every item below is copied from a record in this archive; the record is named in
 
 ## Build trail
 
-- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-victoriametrics-v1.157.0-CE-ubuntu24.04-r3.trail.json`, published beside this archive and signed with the release key (`ReadyStack-victoriametrics-v1.157.0-CE-ubuntu24.04-r3.trail.json.sigstore`), and readable at https://readystack.dev/products/victoriametrics/trail/v1.157.0-CE-ubuntu24.04-r3.
+- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-victoriametrics-v1.157.0-CE-ubuntu24.04-r4.trail.json`, published beside this archive and signed with the release key (`ReadyStack-victoriametrics-v1.157.0-CE-ubuntu24.04-r4.trail.json.sigstore`), and readable at https://readystack.dev/products/victoriametrics/trail/v1.157.0-CE-ubuntu24.04-r4.
 

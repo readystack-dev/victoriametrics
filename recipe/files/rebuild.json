@@ -21,8 +21,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1797415679,
-    "tree_hash": "sha256:5b593350653e21b85c6aa5ff87e2a19b56cc2d4ef3e997412efe7ffc84a2d981"
+    "source_date_epoch": 1798104576,
+    "tree_hash": "sha256:339a2f8d1910b8217a3d5c61e5516d5dd41aecef61fa78f6936e616712f5c639"
   },
   "probe": {
     "http_path": "/health",
@@ -31,8 +31,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:9f301be6f8c0393561dc5c13e67aa45003e8c9bd555bd33d26db9e11b9510d43",
-    "image_manifest_digest": "sha256:8a8a96356dbb9c88be6a4b946f35ea55d47ae6e50df5bec9263d4cf473a9b0a8",
-    "name": "docker.io/readystack/victoriametrics:v1.157.0-CE-ubuntu24.04-r3"
+    "config_digest": "sha256:af7bb64b0b7e2c02becb624b435833b4337e03891fce123da4d5a3b9931f1b3e",
+    "image_manifest_digest": "sha256:5cb576301de7c2731ca2797bc87afbeb538d9aa35d69e8807b8ac6518ef159dd",
+    "name": "docker.io/readystack/victoriametrics:v1.157.0-CE-ubuntu24.04-r4"
   }
 }
